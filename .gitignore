@@ -1,0 +1,8 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+models_artifacts/*.joblib
+models_artifacts/**/*.joblib
